@@ -1,0 +1,48 @@
+SERVICE AGREEMENT
+
+This Service Agreement ("Agreement") is entered into as of January 15, 2026, by and between:
+
+VENDOR: Acme Technologies Ltd., a corporation incorporated under the laws of Delaware,
+with principal offices at 123 Innovation Drive, San Francisco, CA 94105 ("Service Provider")
+
+CLIENT: GlobalCorp Industries Inc., a corporation incorporated under the laws of New York,
+with principal offices at 456 Enterprise Avenue, New York, NY 10001 ("Client")
+
+1. SERVICES
+Service Provider agrees to provide software development and consulting services as described
+in Schedule A attached hereto. Services shall commence on February 1, 2026.
+
+2. TERM
+This Agreement shall be effective from February 1, 2026 and shall continue for a period of
+twelve (12) months, expiring on January 31, 2027, unless earlier terminated.
+
+3. COMPENSATION
+Client shall pay Service Provider a monthly retainer of $25,000 USD, due on the first
+business day of each calendar month. Total contract value: $300,000 USD.
+
+4. PAYMENT TERMS
+Invoices are due within thirty (30) days of receipt. Late payments shall accrue interest
+at 1.5% per month. Client may not withhold payment for disputed amounts exceeding $5,000
+without prior written notice.
+
+5. CONFIDENTIALITY
+Each party agrees to maintain the confidentiality of the other party's proprietary
+information for a period of five (5) years following termination of this Agreement.
+
+6. TERMINATION
+Either party may terminate this Agreement with sixty (60) days written notice.
+Termination for cause requires thirty (30) days written notice and opportunity to cure.
+
+7. PENALTIES
+In the event of Service Provider's failure to deliver key milestones within 15 days
+of agreed dates, Client may deduct 2% of monthly retainer per week of delay,
+up to a maximum of 10% of total contract value.
+
+8. GOVERNING LAW
+This Agreement shall be governed by the laws of the State of Delaware.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.
+
+Acme Technologies Ltd.                    GlobalCorp Industries Inc.
+By: Sarah Chen, CEO                       By: Michael Torres, VP Operations
+Date: January 15, 2026                    Date: January 15, 2026
